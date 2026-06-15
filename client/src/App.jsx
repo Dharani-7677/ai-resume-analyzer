@@ -36,7 +36,7 @@ function App() {
 
     try {
       // Connect dynamic payload directly target port local server address point location url link
-      const response = await axios.post('http://localhost:5000/api/resumes/upload', formData, {
+      const res = await axios.post("https://YOUR-RENDER-BACKEND-URL.onrender.com/api/resumes/upload", formData);, {
         headers: { 'Content-Type': 'multipart/form-data' }
       });
       
